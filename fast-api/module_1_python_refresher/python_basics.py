@@ -1,0 +1,1 @@
+print('Hello Blue.', '2 + 4 =', str(2 + 4) + '.')
