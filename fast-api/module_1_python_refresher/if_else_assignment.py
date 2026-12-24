@@ -1,6 +1,6 @@
-import random
+from random import randint
 
-num_grade = random.randint(0, 100)
+num_grade = randint(0, 100)
 letter_grade = ''
 
 if num_grade >= 90:
