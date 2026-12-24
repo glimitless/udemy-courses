@@ -8,9 +8,9 @@ def make_user(first_name:str, last_name:str, age:int) -> dict:
     """
 
     user_dict = {
-        first_name,
-        last_name,
-        age
+        'first_name': first_name,
+        'last_name': last_name,
+        'age': age
     }
 
     return user_dict
